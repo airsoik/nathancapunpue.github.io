@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nathan Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="cursor-light"></div>
+
+<nav>
+
+<div class="logo">
+NATHAN
+</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+<li><a href="#">Projects</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+
+</ul>
+
+</nav>
+
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
+NATHAN<br>
+CAPUNPUE
+</h1>
+
+<p>
+Designer • Developer • Photographer
+</p>
+
+<a href="#" class="btn">
+View Projects
+</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="profile.png" alt="">
+
+</div>
+
+</section>
+
+
+<section class="projects">
+
+<div class="title">
+Selected Work
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<span>01</span>
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=700">
+
+<h2>Weather Monitoring</h2>
+
+</div>
+
+<div class="card">
+
+<span>02</span>
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700">
+
+<h2>Arduino Projects</h2>
+
+</div>
+
+<div class="card">
+
+<span>03</span>
+
+<img src="pic.png">
+
+<h2>Photography</h2>
+
+</div>
+
+<div class="card">
+
+<span>04</span>
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700">
+
+<h2>Graphic Design</h2>
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+const light=document.querySelector(".cursor-light");
+
+document.addEventListener("mousemove",(e)=>{
+
+light.style.left=e.clientX+"px";
+light.style.top=e.clientY+"px";
+
+});
+
+</script>
+
+</body>
+</html>
